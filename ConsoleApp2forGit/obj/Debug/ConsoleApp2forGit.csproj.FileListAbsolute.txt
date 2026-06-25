@@ -1,0 +1,7 @@
+D:\Git Repos\ConsoleApp2forGit\ConsoleApp2forGit\bin\Debug\ConsoleApp2forGit.exe.config
+D:\Git Repos\ConsoleApp2forGit\ConsoleApp2forGit\bin\Debug\ConsoleApp2forGit.exe
+D:\Git Repos\ConsoleApp2forGit\ConsoleApp2forGit\bin\Debug\ConsoleApp2forGit.pdb
+D:\Git Repos\ConsoleApp2forGit\ConsoleApp2forGit\obj\Debug\ConsoleApp2forGit.csproj.AssemblyReference.cache
+D:\Git Repos\ConsoleApp2forGit\ConsoleApp2forGit\obj\Debug\ConsoleApp2forGit.csproj.CoreCompileInputs.cache
+D:\Git Repos\ConsoleApp2forGit\ConsoleApp2forGit\obj\Debug\ConsoleApp2forGit.exe
+D:\Git Repos\ConsoleApp2forGit\ConsoleApp2forGit\obj\Debug\ConsoleApp2forGit.pdb
